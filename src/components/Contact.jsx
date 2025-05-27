@@ -133,9 +133,7 @@ const Contact = () => {
                 />
                 <span className='text-gray-700 font-medium'>reachable</span>
               </div>
-            </div>
-
-            <p className='text-gray-600 text-lg leading-relaxed mb-8'>
+            </div>            <p className='text-gray-600 text-lg leading-relaxed mb-8'>
               Looking for collaboration? Send an email to{" "}
               <a
                 href='mailto:info@reachableads.com'
@@ -143,7 +141,7 @@ const Contact = () => {
               >
                 info@reachableads.com
               </a>{" "}
-              for available for enquires and collaborations,
+              for enquiries and collaborations.
             </p>
 
             <p className='text-sm text-gray-500'>
