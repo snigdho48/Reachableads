@@ -82,10 +82,9 @@ const Contact = () => {
       setIsSubmitting(false);
     }
   };
-  return (
-    <section
+  return (    <section
       id='contact'
-      className='py-20 bg-gradient-to-br from-green-100 to-blue-100 relative overflow-hidden'
+      className='py-20 bg-gradient-to-br from-green-100 to-blue-100 dark:from-gray-800 dark:to-gray-900 relative overflow-hidden transition-colors duration-300'
       aria-labelledby="contact-heading"
     >
       {/* Background decorative elements */}
@@ -117,11 +116,10 @@ const Contact = () => {
       </div>
 
       <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>        <div className='flex flex-col lg:flex-row items-center gap-12'>
-          {/* Left content */}          <div className='lg:w-1/2'>
-            <h2 id="contact-heading" className='text-4xl md:text-5xl font-bold text-gray-800 mb-6'>
+          {/* Left content */}          <div className='lg:w-1/2'>            <h2 id="contact-heading" className='text-4xl md:text-5xl font-bold text-gray-800 dark:text-gray-100 mb-6'>
               We are also
               <br />
-              <span className='text-green-600'>reachable</span>
+              <span className='text-green-600 dark:text-green-400'>reachable</span>
             </h2>
 
             <div className='mb-8'>
